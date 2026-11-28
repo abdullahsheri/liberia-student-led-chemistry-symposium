@@ -243,7 +243,7 @@ button {
     align-items: center;
     color: var(--white);
     background:
-        url("images/symposium-banner.jpg")
+        url("Images/symposium-banner.jpg")
         center / cover no-repeat;
 }
 
@@ -856,7 +856,7 @@ button {
 .join-section {
     background:
         linear-gradient(rgba(9, 29, 49, 0.92), rgba(9, 29, 49, 0.92)),
-        url("images/symposium-banner.jpg") center / cover no-repeat;
+        url("Images/symposium-banner.jpg") center / cover no-repeat;
     text-align: center;
     color: var(--white);
 }
