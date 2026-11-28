@@ -1,0 +1,1375 @@
+
+/* =========================================
+   CHEMISTRY SYMPOSIUM IN LIBERIA
+   Main Website Stylesheet
+========================================= */
+
+
+/* 1. GLOBAL STYLES */
+
+:root {
+    --navy: #102b46;
+    --navy-dark: #091d31;
+    --blue: #1769aa;
+    --blue-light: #eaf3fa;
+    --gold: #d5a638;
+    --gold-light: #f5e8c7;
+    --white: #ffffff;
+    --light: #f5f8fb;
+    --text: #344454;
+    --muted: #718092;
+    --border: #e1e8ef;
+    --shadow: 0 12px 35px rgba(16, 43, 70, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+body.lightbox-open {
+    overflow: hidden;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container {
+    width: min(1160px, 90%);
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+.section-label {
+    display: inline-block;
+    color: var(--blue);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    margin-bottom: 13px;
+}
+
+.section-heading {
+    max-width: 720px;
+    text-align: center;
+    margin: 0 auto 48px;
+}
+
+.section-heading h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--navy);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.section-heading > p {
+    color: var(--muted);
+    font-size: 1.02rem;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid transparent;
+    border-radius: 5px;
+    padding: 13px 25px;
+    font-size: 0.92rem;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--navy-dark);
+}
+
+.btn-primary:hover {
+    background: #e4b94f;
+    transform: translateY(-3px);
+}
+
+.btn-outline {
+    border-color: rgba(255, 255, 255, 0.8);
+    color: var(--white);
+}
+
+.btn-outline:hover {
+    background: var(--white);
+    color: var(--navy);
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--blue);
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.text-link:hover {
+    color: var(--navy);
+}
+
+
+/* 2. HEADER AND NAVIGATION */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--white);
+    box-shadow: 0 3px 18px rgba(0, 0, 0, 0.07);
+}
+
+.nav-container {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    color: var(--navy);
+    font-weight: 800;
+    line-height: 1.2;
+    font-size: 0.98rem;
+}
+
+.logo img {
+    width: 54px;
+    height: 54px;
+    object-fit: contain;
+}
+
+.logo small {
+    display: block;
+    color: var(--blue);
+    font-size: 0.76rem;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.nav-link {
+    color: var(--navy);
+    font-size: 0.84rem;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--blue);
+}
+
+.nav-contact {
+    background: var(--navy);
+    color: var(--white);
+    padding: 10px 17px;
+    border-radius: 4px;
+}
+
+.nav-contact:hover {
+    background: var(--blue);
+    color: var(--white);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    width: 35px;
+    padding: 5px;
+}
+
+.menu-toggle span {
+    display: block;
+    height: 3px;
+    background: var(--navy);
+    margin: 6px 0;
+    border-radius: 5px;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 630px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: var(--white);
+    background:
+        url("images/symposium-banner.jpg")
+        center / cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(5, 23, 41, 0.92),
+        rgba(8, 35, 60, 0.75),
+        rgba(8, 35, 60, 0.32)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.hero-label {
+    display: inline-block;
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 800;
+    font-size: 0.8rem;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    max-width: 800px;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.7rem, 6vw, 4.7rem);
+    line-height: 1.12;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero-content > p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+
+/* 4. INTRODUCTION */
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.intro-image {
+    height: 430px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+}
+
+.intro-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.intro-content h2 {
+    font-family: "Playfair Display", serif;
+    color: var(--navy);
+    font-size: clamp(2rem, 4vw, 2.7rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.intro-content p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+
+/* 5. ABOUT SECTION */
+
+.about-section {
+    background: var(--light);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    background: var(--white);
+    padding: 35px 28px;
+    border-radius: 8px;
+    box-shadow: var(--shadow);
+    border-bottom: 4px solid var(--gold);
+    transition: transform 0.25s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+}
+
+.card-icon {
+    font-size: 2.1rem;
+    margin-bottom: 15px;
+}
+
+.info-card h3 {
+    color: var(--navy);
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+
+/* 6. OBJECTIVES */
+
+.objectives-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.objective-card {
+    padding: 30px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    transition: 0.25s ease;
+}
+
+.objective-card:hover {
+    border-color: var(--gold);
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+.objective-number {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.objective-card h3 {
+    color: var(--navy);
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.objective-card p {
+    color: var(--muted);
+    font-size: 0.94rem;
+}
+
+
+/* 7. FOUNDER SECTION */
+
+.founder-section {
+    background: var(--blue-light);
+}
+
+.founder-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 60px;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.founder-image {
+    height: 470px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--white);
+    box-shadow: var(--shadow);
+}
+
+.founder-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.founder-role {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.founder-content h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--navy);
+    font-size: 2.3rem;
+    margin-bottom: 18px;
+}
+
+.founder-content > p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+
+.award-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: var(--white);
+    padding: 17px;
+    border-left: 4px solid var(--gold);
+    border-radius: 5px;
+    margin-bottom: 25px;
+}
+
+.award-icon {
+    font-size: 2rem;
+}
+
+.award-box strong {
+    display: block;
+    color: var(--navy);
+}
+
+.award-box p {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+
+/* 8. FOUNDER'S MESSAGE */
+
+.founder-message-section {
+    background: var(--white);
+}
+
+.founder-message-container {
+    max-width: 900px;
+}
+
+.message-content {
+    background: var(--light);
+    padding: 45px;
+    border-radius: 8px;
+    border-top: 5px solid var(--gold);
+}
+
+.message-content > p {
+    color: var(--text);
+    margin-bottom: 25px;
+}
+
+.message-goal {
+    display: grid;
+    grid-template-columns: 52px 1fr;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.message-goal > span {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--navy);
+    color: var(--gold);
+    font-weight: 800;
+    border-radius: 50%;
+}
+
+.message-goal h3 {
+    color: var(--navy);
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.message-goal p {
+    color: var(--muted);
+}
+
+.collaboration-message {
+    background: var(--blue-light);
+    padding: 28px;
+    border-radius: 6px;
+    margin-top: 35px;
+}
+
+.collaboration-message h3 {
+    color: var(--navy);
+    font-family: "Playfair Display", serif;
+    font-size: 1.6rem;
+    margin-bottom: 14px;
+}
+
+.collaboration-message p {
+    margin-bottom: 13px;
+}
+
+.closing-message {
+    color: var(--navy);
+    font-weight: 800;
+    font-style: italic;
+}
+
+.founder-signature {
+    display: flex;
+    flex-direction: column;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #cbdbe8;
+}
+
+.founder-signature strong {
+    color: var(--navy);
+    font-family: "Playfair Display", serif;
+    font-size: 1.2rem;
+}
+
+.founder-signature span {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+
+/* 9. SYMPOSIUM SECTION */
+
+.symposium-section {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.symposium-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.symposium-content .section-label {
+    color: var(--gold);
+}
+
+.symposium-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.symposium-content p {
+    color: rgba(255, 255, 255, 0.78);
+    margin-bottom: 16px;
+}
+
+.symposium-content .btn {
+    margin-top: 10px;
+}
+
+.symposium-image {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 4px solid rgba(255, 255, 255, 0.15);
+}
+
+.symposium-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* 10. PHOTO GALLERY */
+
+.gallery-section {
+    background: var(--light);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.gallery-item {
+    min-width: 0;
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(16, 43, 70, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 245px;
+    object-fit: cover;
+    cursor: zoom-in;
+    background: #e6edf3;
+    transition: transform 0.35s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.035);
+}
+
+.gallery-item figcaption {
+    position: relative;
+    padding: 22px 22px 24px;
+}
+
+.gallery-number {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.gallery-item h3 {
+    color: var(--navy);
+    font-size: 1.08rem;
+    margin-bottom: 7px;
+    line-height: 1.4;
+}
+
+.gallery-item figcaption p {
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.gallery-poster img {
+    object-fit: contain;
+    background: #e6edf3;
+}
+
+.gallery-note {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 30px;
+}
+
+
+/* 11. PHOTO LIGHTBOX */
+
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 65px 80px;
+    background: rgba(3, 12, 22, 0.96);
+}
+
+.lightbox.active {
+    display: flex;
+}
+
+.lightbox-content {
+    width: 100%;
+    max-width: 1050px;
+    text-align: center;
+}
+
+.lightbox-content img {
+    max-width: 100%;
+    max-height: 72vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+.lightbox-content p {
+    color: var(--white);
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin-top: 17px;
+}
+
+.lightbox-content span {
+    display: inline-block;
+    color: #c7d2dc;
+    font-size: 0.85rem;
+    margin-top: 6px;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: var(--white);
+    background: transparent;
+    border: none;
+    font-size: 2.7rem;
+    line-height: 1;
+    z-index: 3;
+}
+
+.lightbox-close:hover {
+    color: var(--gold);
+}
+
+.lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 55px;
+    border: none;
+    border-radius: 4px;
+    background: rgba(255, 255, 255, 0.13);
+    color: var(--white);
+    font-size: 1.5rem;
+    transition: background 0.2s ease;
+}
+
+.lightbox-nav:hover {
+    background: var(--blue);
+}
+
+.lightbox-prev {
+    left: 20px;
+}
+
+.lightbox-next {
+    right: 20px;
+}
+
+
+/* 12. PROGRAMS SECTION */
+
+.programs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.program-card {
+    border: 1px solid var(--border);
+    padding: 28px 23px;
+    border-radius: 7px;
+    transition: 0.25s ease;
+}
+
+.program-card:hover {
+    border-color: var(--gold);
+    box-shadow: var(--shadow);
+    transform: translateY(-5px);
+}
+
+.program-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.program-card h3 {
+    color: var(--navy);
+    font-size: 1.08rem;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.program-card p {
+    color: var(--muted);
+    font-size: 0.91rem;
+}
+
+
+/* 13. JOIN SECTION */
+
+.join-section {
+    background:
+        linear-gradient(rgba(9, 29, 49, 0.92), rgba(9, 29, 49, 0.92)),
+        url("images/symposium-banner.jpg") center / cover no-repeat;
+    text-align: center;
+    color: var(--white);
+}
+
+.join-content {
+    max-width: 800px;
+}
+
+.join-content .section-label {
+    color: var(--gold);
+}
+
+.join-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.join-content p {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 27px;
+}
+
+
+/* 14. CONTACT SECTION */
+
+.contact-section {
+    background: var(--light);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 45px;
+    align-items: start;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 17px;
+    align-items: flex-start;
+    background: var(--white);
+    padding: 22px;
+    border-radius: 6px;
+    box-shadow: var(--shadow);
+}
+
+.contact-icon {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue-light);
+    color: var(--blue);
+    border-radius: 50%;
+    font-size: 1.3rem;
+    flex-shrink: 0;
+}
+
+.contact-item h3 {
+    color: var(--navy);
+    font-size: 1rem;
+    margin-bottom: 5px;
+}
+
+.contact-item p,
+.contact-item a {
+    color: var(--muted);
+    font-size: 0.93rem;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a:hover {
+    color: var(--blue);
+}
+
+.contact-form {
+    background: var(--white);
+    padding: 32px;
+    border-radius: 7px;
+    box-shadow: var(--shadow);
+}
+
+.contact-form h3 {
+    font-family: "Playfair Display", serif;
+    color: var(--navy);
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    color: var(--navy);
+    font-size: 0.88rem;
+    font-weight: 700;
+    margin-bottom: 7px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 12px 14px;
+    margin-bottom: 17px;
+    color: var(--text);
+    background: var(--white);
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(23, 105, 170, 0.1);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+}
+
+.form-note {
+    color: var(--muted);
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 12px;
+}
+
+
+/* 15. FOOTER */
+
+.footer {
+    background: var(--navy-dark);
+    color: var(--white);
+    padding-top: 65px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 0.8fr 1fr;
+    gap: 50px;
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.footer-logo small {
+    color: var(--gold);
+}
+
+.footer-brand > p {
+    max-width: 350px;
+    color: rgba(255, 255, 255, 0.68);
+    font-size: 0.92rem;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer h3 {
+    color: var(--gold);
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+}
+
+.footer-links a,
+.footer-contact a {
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 0.9rem;
+    overflow-wrap: anywhere;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--gold);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 20px 5%;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 0.85rem;
+}
+
+
+/* 16. FLOATING WHATSAPP BUTTON */
+
+.whatsapp-float {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 900;
+    background: #168b4a;
+    color: var(--white);
+    padding: 13px 19px;
+    border-radius: 50px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+    font-size: 0.88rem;
+    font-weight: 800;
+    transition: 0.25s ease;
+}
+
+.whatsapp-float:hover {
+    background: #0f713b;
+    transform: translateY(-4px);
+}
+
+
+/* 17. TABLET RESPONSIVENESS */
+
+@media (max-width: 1000px) {
+
+    .nav-menu {
+        gap: 13px;
+    }
+
+    .nav-link {
+        font-size: 0.78rem;
+    }
+
+    .about-grid,
+    .objectives-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .programs-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-grid,
+    .founder-grid,
+    .symposium-grid {
+        gap: 35px;
+    }
+
+}
+
+
+/* 18. MOBILE RESPONSIVENESS */
+
+@media (max-width: 760px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .nav-container {
+        min-height: 72px;
+    }
+
+    .logo img {
+        width: 47px;
+        height: 47px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 72px;
+        left: 0;
+        right: 0;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        background: var(--white);
+        padding: 10px 5% 20px;
+        box-shadow: 0 12px 18px rgba(0, 0, 0, 0.09);
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-link {
+        display: block;
+        padding: 12px 5px;
+        border-bottom: 1px solid var(--border);
+        font-size: 0.9rem;
+    }
+
+    .nav-contact {
+        margin-top: 10px;
+        text-align: center;
+        border-bottom: none;
+    }
+
+    .hero {
+        min-height: 570px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: clamp(2.4rem, 9vw, 3.5rem);
+    }
+
+    .hero-content > p {
+        font-size: 1rem;
+    }
+
+    .intro-grid,
+    .founder-grid,
+    .symposium-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro-image {
+        height: 320px;
+    }
+
+    .founder-image {
+        height: 430px;
+        max-width: 450px;
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    .symposium-image {
+        height: 300px;
+    }
+
+    .message-content {
+        padding: 27px 22px;
+    }
+
+    .message-goal {
+        grid-template-columns: 42px 1fr;
+        gap: 13px;
+    }
+
+    .message-goal > span {
+        width: 40px;
+        height: 40px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 17px;
+    }
+
+    .gallery-item img {
+        height: 190px;
+    }
+
+    .gallery-item figcaption {
+        padding: 17px;
+    }
+
+    .gallery-item h3 {
+        font-size: 0.98rem;
+    }
+
+    .gallery-item figcaption p {
+        font-size: 0.83rem;
+    }
+
+    .lightbox {
+        padding: 65px 48px;
+    }
+
+    .lightbox-content img {
+        max-height: 65vh;
+    }
+
+    .lightbox-prev {
+        left: 5px;
+    }
+
+    .lightbox-next {
+        right: 5px;
+    }
+
+    .lightbox-nav {
+        width: 37px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+
+    .lightbox-close {
+        right: 15px;
+        top: 15px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+}
+
+
+/* 19. SMALL MOBILE SCREENS */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 91%;
+    }
+
+    .hero {
+        min-height: 540px;
+    }
+
+    .hero-label {
+        letter-spacing: 2px;
+        font-size: 0.7rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about-grid,
+    .objectives-grid,
+    .programs-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 245px;
+    }
+
+    .gallery-item figcaption {
+        padding: 20px;
+    }
+
+    .contact-form {
+        padding: 24px 18px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+
+    .whatsapp-float {
+        right: 13px;
+        bottom: 13px;
+        padding: 11px 15px;
+        font-size: 0.8rem;
+    }
+
+}
+
+
+/* 20. REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}
+
+/* PHOTO 2 - ORGANIZER IMAGE */
+
+.gallery-item:nth-child(2) img {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    object-position: center;
+    background: #eaf3fa;
+}
